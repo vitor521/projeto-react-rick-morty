@@ -1,0 +1,2 @@
+# projeto-react-rick-morty
+
