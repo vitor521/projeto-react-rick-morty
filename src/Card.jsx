@@ -1,13 +1,13 @@
 import React from 'react';
 import './Card.css'
 
-function Card() {
+function Card(props) {
     return (
         <>
 
         <div className='card'>
         <h2>Rick Sanchez</h2>
-        <img src="https://rickandmortyapi.com/api/character/avatar/1.jpeg" />
+        <img src= "https://rickandmortyapi.com/api/character/avatar/1.jpeg" />
       </div>
         
         </>
